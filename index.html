@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2e9">
+  <meta name="description" content="从真实大白兔糖纸样本出发，拆解品牌视觉线索，再创作可编辑、可导出的 RABBIT LAB 课程概念糖纸。">
+  <title>RABBIT LAB｜大白兔糖纸美学交互生成实验室</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="js/design.js" defer></script>
+  <script src="js/research.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">跳到正文</a>
+  <header class="site-header">
+    <div class="shell nav-inner">
+      <a class="wordmark" href="#home" aria-label="RABBIT LAB 首页">
+        <img src="assets/mark.svg" width="36" height="36" alt="">
+        <span>RABBIT LAB</span>
+      </a>
+      <nav aria-label="主要导航">
+        <a href="#home" aria-current="location">首页</a>
+        <a href="#genes">品牌基因</a>
+        <a href="#themes">主题</a>
+        <a href="#editor">编辑器</a>
+        <a href="#series">系列作品</a>
+      </nav>
+      <a class="nav-collection" href="#collection">我的收藏 <span id="nav-count">0</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero shell">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i>T2 设计创意编程 <span class="thin-rule"></span> 课程概念</span>
+        <h1 aria-label="RABBIT LAB 大白兔糖纸美学交互生成实验室"><span>RABBIT</span><span>LAB<span class="period">.</span></span></h1>
+        <h2>大白兔糖纸美学<br>交互生成实验室</h2>
+        <p>从一张真实糖纸出发。展开包装、拆解视觉线索，再用边带纹样做出自己的系列。</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#editor">开始设计</a>
+          <a class="button outline" href="#genes">读懂经典糖纸</a>
+        </div>
+      </div>
+
+      <figure id="unfold-demo" class="specimen is-folded">
+        <div class="specimen-head">
+          <span>SPECIMEN / 实物样本</span>
+          <span id="unfold-state" aria-live="polite">包裹状态</span>
+        </div>
+        <div class="specimen-viewport">
+          <div class="specimen-cross cross-top" aria-hidden="true">+</div>
+          <div class="specimen-cross cross-bottom" aria-hidden="true">+</div>
+          <div class="specimen-orbit" aria-hidden="true"></div>
+          <svg class="specimen-photo folded-photo" viewBox="43 226 363 150" role="img" aria-label="两端扭结的大白兔原味奶糖实物">
+            <defs><clipPath id="folded-outline">
+              <path d="M53 311L60 304L76 300L97 302L114 309L126 310L136 297L142 278L164 270L194 267L229 264L262 261L284 255L300 256L317 268L328 263L350 255L373 250L396 243L399 252L387 257L383 264L372 265L365 274L349 281L331 281L321 286L310 302L301 314L262 324L221 329L187 338L165 344L144 333L130 324L124 342L123 354L117 371L104 364L91 354L79 350L67 341L57 331L52 322Z"/>
+            </clipPath></defs>
+            <image href="assets/candy-specimen.jpg" width="900" height="597" clip-path="url(#folded-outline)"/>
+          </svg>
+          <svg class="specimen-photo unfolded-photo" viewBox="468 201 415 227" role="img" aria-label="纸面展开后的真实原味大白兔糖纸" aria-hidden="true">
+            <defs><clipPath id="flat-outline">
+              <path d="M491 208L528 210L566 208L613 210L665 211L708 211L748 207L793 213L830 211L869 208L871 264L877 309L874 367L880 421L812 422L758 420L704 424L656 420L610 421L558 415L518 423L472 417L477 365L479 316L483 266Z"/>
+            </clipPath></defs>
+            <image href="assets/candy-specimen.jpg" width="900" height="597" clip-path="url(#flat-outline)"/>
+          </svg>
+          <button class="twist twist-left" type="button" aria-label="点击左端扭结展开糖纸" aria-expanded="false"><span>+</span><small>左端扭结</small></button>
+          <button class="twist twist-right" type="button" aria-label="点击右端扭结展开糖纸" aria-expanded="false"><span>+</span><small>右端扭结</small></button>
+        </div>
+        <figcaption>
+          <a href="https://boron.orientaldaily.com.my/news/buzz/2026/08/06/838749" target="_blank" rel="noopener">经典原味奶糖 [09]</a>
+          <button type="button" class="specimen-toggle" aria-expanded="false">展开糖纸</button>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="genes" class="section paper-section">
+      <div class="shell">
+        <div class="section-heading">
+          <div><span class="eyebrow">VISUAL IDENTITY</span><h2>品牌基因拆解</h2></div>
+          <p>点击照片上的取样点，观察一张糖纸如何组织图形、文字和开封动作。</p>
+        </div>
+        <div class="gene-workspace">
+          <div class="gene-plate">
+            <div class="plate-label"><span>ORIGINAL WRAPPER</span><span>实物样本 [09]</span></div>
+            <div class="gene-image" id="gene-image">
+              <svg viewBox="460 185 433 259" role="img" aria-label="展开的原味奶糖糖纸，包含中央白兔、品牌字和两端蓝色兔纹">
+                <image href="assets/candy-specimen.jpg" width="900" height="597"/>
+              </svg>
+              <button class="hotspot pin-1" data-gene="0" type="button" aria-label="1 中央白兔与黑红底形" aria-pressed="true">1</button>
+              <button class="hotspot pin-2" data-gene="1" type="button" aria-label="2 重复兔纹边带" aria-pressed="false">2</button>
+              <button class="hotspot pin-3" data-gene="2" type="button" aria-label="3 中英文品牌字样" aria-pressed="false">3</button>
+              <button class="hotspot pin-4" data-gene="3" type="button" aria-label="4 两端扭结开封结构" aria-pressed="false">4</button>
+              <button class="hotspot pin-5" data-gene="4" type="button" aria-label="5 样本色" aria-pressed="false">5</button>
+            </div>
+            <p class="plate-note">平面样本的中央区与两端边带 [09]</p>
+          </div>
+          <div class="gene-panel">
+            <div id="gene-list" class="gene-list" role="group" aria-label="五个识别线索"></div>
+            <div id="gene-detail" class="gene-detail" aria-live="polite"></div>
+            <a class="gene-to-editor" href="#editor"><strong>固定中央区，重组两端边带</strong><span>在编辑器试一试</span></a>
+          </div>
+        </div>
+        <details class="research" id="research">
+          <summary>展开 T2 研究档案 <span>品牌时间轴 · 赛事命题 · 联名案例</span></summary>
+          <div id="research-content"></div>
+        </details>
+      </div>
+    </section>
+
+    <section id="themes" class="section shell">
+      <div class="section-heading">
+        <div><span class="eyebrow">PATTERN LIBRARY</span><h2>选择一个主题</h2></div>
+        <p>四个主题各有一组起始纹样。选中后，可以在编辑器里继续调整。</p>
+      </div>
+      <div id="theme-grid" class="theme-grid"></div>
+    </section>
+
+    <section id="editor" class="section editor-section">
+      <div class="shell">
+        <div class="section-heading">
+          <div><span class="eyebrow">WRAPPER WORKBENCH</span><h2>糖纸编辑器</h2></div>
+          <p>中央的 RABBIT LAB 识别区固定。主题、颜色、字体和排布作用于左右边带。</p>
+        </div>
+        <div class="editor-grid">
+          <form id="controls" class="controls" aria-label="糖纸参数">
+            <div class="control-head"><h3>边带参数</h3><button type="button" class="text-button" id="reset-draft">重置</button></div>
+            <div id="mobile-preview" class="mobile-preview" aria-hidden="true"></div>
+            <label for="theme">主题</label><select id="theme" name="theme"></select>
+            <label for="pattern">图案</label><select id="pattern" name="pattern"></select>
+            <label for="palette">配色</label><select id="palette" name="palette"></select>
+            <label for="font">边带字体</label><select id="font" name="font"></select>
+            <label for="layout">边带版式</label><select id="layout" name="layout"></select>
+            <label class="range-label" for="density">图案密度 <output id="density-value" for="density">5</output></label>
+            <input id="density" name="density" type="range" min="2" max="9" step="1">
+            <label class="range-label" for="scale">图案尺度 <output id="scale-value" for="scale">105%</output></label>
+            <input id="scale" name="scale" type="range" min="60" max="145" step="1">
+            <label for="flow">排列走势</label><select id="flow" name="flow"></select>
+          </form>
+          <div class="workbench">
+            <div class="workbench-head">
+              <h3>实时预览</h3>
+              <div class="view-switch" role="group" aria-label="预览方式">
+                <button type="button" data-preview="design" aria-pressed="true">当前设计</button>
+                <button type="button" data-preview="compare" aria-pressed="false">原样对比</button>
+              </div>
+            </div>
+            <div class="workbench-canvas">
+              <div id="preview-pair" class="preview-pair">
+                <figure id="compare-original" hidden>
+                  <div class="reference-paper">
+                    <svg viewBox="460 185 433 259" role="img" aria-label="原始大白兔糖纸照片 [09]">
+                      <image href="assets/candy-specimen.jpg" width="900" height="597"/>
+                    </svg>
+                  </div>
+                  <figcaption>经典糖纸 [09] · 研究样本</figcaption>
+                </figure>
+                <figure>
+                  <div id="live-wrapper" class="live-wrapper" role="img" aria-label="实时生成的课程概念糖纸"></div>
+                  <figcaption id="design-caption"></figcaption>
+                </figure>
+              </div>
+            </div>
+            <div class="workbench-meta"><span class="lock">&#9670; 中央识别区已锁定</span><span id="current-settings"></span></div>
+            <div class="workbench-actions">
+              <button id="export-single" class="button primary" type="button">导出高清 PNG</button>
+              <button id="save-favorite" class="button outline" type="button">收藏设计</button>
+              <button id="add-series" class="button outline" type="button">加入系列</button>
+            </div>
+            <p id="draft-status" class="storage-status" aria-live="polite"></p>
+          </div>
+        </div>
+        <div class="applications">
+          <div class="application-info">
+            <span class="eyebrow">PATTERN APPLICATIONS</span>
+            <h3>从糖纸到标签和海报</h3>
+            <p>同一组边纹可以换一种尺度，在不同载体上保持相同的节奏。</p>
+            <div class="view-switch" role="group" aria-label="衍生载体">
+              <button type="button" data-application="tag" aria-pressed="true">标签</button>
+              <button type="button" data-application="poster" aria-pressed="false">海报</button>
+            </div>
+            <button type="button" id="export-application" class="text-button">导出当前衍生图 PNG</button>
+          </div>
+          <div class="application-stage" id="application-stage" data-mode="tag">
+            <div id="application-art" class="application-art" role="img" aria-label="应用当前糖纸纹样的标签"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="series" class="section shell">
+      <div class="section-heading">
+        <div><span class="eyebrow">THE SIX-PIECE SERIES</span><h2>六款系列作品</h2></div>
+        <p>六张糖纸共用中央识别区与边带宽度。选择一款可以送回编辑器继续修改。</p>
+      </div>
+      <div class="series-tools">
+        <button id="export-series" class="button primary" type="button">导出系列总览 PNG</button>
+        <button id="restore-series" class="button outline" type="button">恢复研究预设</button>
+      </div>
+      <div id="series-grid" class="series-grid"></div>
+      <div id="collection" class="collection">
+        <div class="collection-head"><h3>我的收藏</h3><p>收藏和系列保存在当前浏览器。</p></div>
+        <div id="favorite-grid" class="favorite-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="wordmark" href="#home"><img src="assets/mark.svg" width="36" height="36" alt=""><span>RABBIT LAB</span></a>
+      <p>课程概念作品。商品图与品牌图文为 T2 研究样本，权利归原权利人。</p>
+      <a href="docs/T2研究索引.md">T2 研究与来源</a>
+    </div>
+  </footer>
+  <dialog id="series-dialog" aria-labelledby="series-dialog-title">
+    <form method="dialog">
+      <h2 id="series-dialog-title">加入六款系列</h2>
+      <p>选择要替换的系列位置。当前设计会作为该位置的自定义变体。</p>
+      <label for="series-slot">系列位置</label>
+      <select id="series-slot"></select>
+      <div class="dialog-actions"><button value="cancel" class="button outline">取消</button><button value="save" class="button primary">保存到系列</button></div>
+    </form>
+  </dialog>
+  <dialog id="reset-series-dialog" aria-labelledby="reset-series-title">
+    <form method="dialog">
+      <h2 id="reset-series-title">恢复六款研究预设？</h2>
+      <p>系列中的自定义变体将被替换。已收藏的设计仍可从收藏打开。</p>
+      <div class="dialog-actions"><button value="cancel" class="button outline">取消</button><button value="reset" class="button primary">恢复预设</button></div>
+    </form>
+  </dialog>
+  <p id="message" class="toast" role="status" aria-live="polite" hidden></p>
+  <noscript><p class="noscript">开启 JavaScript 后可以使用糖纸展开、实时编辑、收藏和导出。</p></noscript>
+</body>
+</html>
